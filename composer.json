@@ -1,13 +1,20 @@
 {
-    "name": "faisal/laravel-error-mailer",
+    "name": "thephpx/laravel-error-mailer",
     "description": "A Laravel package that automatically emails 500-level error traces to a configured email address.",
-    "keywords": ["laravel", "error", "mailer", "exception", "notification", "500"],
+    "keywords": [
+        "laravel",
+        "error",
+        "mailer",
+        "exception",
+        "notification",
+        "500"
+    ],
     "license": "MIT",
     "type": "library",
     "authors": [
         {
-            "name": "Faisal",
-            "email": "faisal@example.com"
+            "name": "Faisal Ahmed",
+            "email": "thephpx@gmail.com"
         }
     ],
     "require": {
@@ -22,18 +29,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Faisal\\LaravelErrorMailer\\": "src/"
+            "Thephpx\\LaravelErrorMailer\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Faisal\\LaravelErrorMailer\\Tests\\": "tests/"
+            "Thephpx\\LaravelErrorMailer\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Faisal\\LaravelErrorMailer\\ErrorMailerServiceProvider"
+                "Thephpx\\LaravelErrorMailer\\ErrorMailerServiceProvider"
             ]
         }
     },
