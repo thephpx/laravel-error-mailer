@@ -1,10 +1,10 @@
 <?php
 
-namespace Faisal\LaravelErrorMailer\Tests\Unit;
+namespace Thephpx\LaravelErrorMailer\Tests\Unit;
 
-use Faisal\LaravelErrorMailer\Listeners\ExceptionListener;
-use Faisal\LaravelErrorMailer\Mail\ErrorOccurredMail;
-use Faisal\LaravelErrorMailer\Tests\TestCase;
+use Thephpx\LaravelErrorMailer\Listeners\ExceptionListener;
+use Thephpx\LaravelErrorMailer\Mail\ErrorOccurredMail;
+use Thephpx\LaravelErrorMailer\Tests\TestCase;
 use Illuminate\Support\Facades\Mail;
 use PHPUnit\Framework\Attributes\Test;
 use RuntimeException;

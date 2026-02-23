@@ -1,10 +1,10 @@
 <?php
 
-namespace Faisal\LaravelErrorMailer;
+namespace Thephpx\LaravelErrorMailer;
 
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Contracts\Debug\ExceptionHandler;
-use Faisal\LaravelErrorMailer\Listeners\ExceptionListener;
+use Thephpx\LaravelErrorMailer\Listeners\ExceptionListener;
 
 class ErrorMailerServiceProvider extends ServiceProvider
 {

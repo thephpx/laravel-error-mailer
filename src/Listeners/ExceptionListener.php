@@ -1,12 +1,12 @@
 <?php
 
-namespace Faisal\LaravelErrorMailer\Listeners;
+namespace Thephpx\LaravelErrorMailer\Listeners;
 
 use Throwable;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
-use Faisal\LaravelErrorMailer\Mail\ErrorOccurredMail;
+use Thephpx\LaravelErrorMailer\Mail\ErrorOccurredMail;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
 class ExceptionListener

@@ -1,9 +1,9 @@
 <?php
 
-namespace Faisal\LaravelErrorMailer\Tests;
+namespace Thephpx\LaravelErrorMailer\Tests;
 
 use Orchestra\Testbench\TestCase as BaseTestCase;
-use Faisal\LaravelErrorMailer\ErrorMailerServiceProvider;
+use Thephpx\LaravelErrorMailer\ErrorMailerServiceProvider;
 
 abstract class TestCase extends BaseTestCase
 {

@@ -37,7 +37,7 @@ A zero-hassle Laravel package that **automatically emails 500-level error stack 
 ### 1. Install via Composer
 
 ```bash
-composer require faisal/laravel-error-mailer
+composer require thephpx/laravel-error-mailer
 ```
 
 Laravel will auto-discover the service provider. No manual registration needed.
@@ -176,4 +176,4 @@ composer install
 
 ## License
 
-MIT © Faisal
+MIT © thephpx (Faisal Ahmed)

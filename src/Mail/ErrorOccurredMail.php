@@ -1,6 +1,6 @@
 <?php
 
-namespace Faisal\LaravelErrorMailer\Mail;
+namespace Thephpx\LaravelErrorMailer\Mail;
 
 use Throwable;
 use Illuminate\Bus\Queueable;
