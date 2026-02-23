@@ -1,6 +1,6 @@
 # Laravel Error Mailer
 
-[![Latest Version](https://img.shields.io/packagist/v/faisal/laravel-error-mailer.svg)](https://packagist.org/packages/faisal/laravel-error-mailer)
+[![Latest Version](https://img.shields.io/packagist/v/thephpx/laravel-error-mailer.svg)](https://packagist.org/packages/thephpx/laravel-error-mailer)
 [![PHP Version](https://img.shields.io/badge/php-%5E8.1-blue)](https://php.net)
 [![Laravel](https://img.shields.io/badge/laravel-10%20%7C%2011%20%7C%2012-red)](https://laravel.com)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
